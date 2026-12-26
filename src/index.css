@@ -1,0 +1,34 @@
+@import url("https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Cairo:wght@400;700;900&family=Rye&display=swap");
+@import "tailwindcss";
+
+html, body, #root { margin: 0; height: 100%; overflow: hidden; background: #000; }
+
+.title-ar { font-family: Amiri, "Traditional Arabic", serif; text-shadow: 0 4px 18px #000; }
+
+.kenburns { animation: kenburns 24s ease-in-out infinite alternate; }
+@keyframes kenburns { from { transform: scale(1.02); } to { transform: scale(1.14) translateX(1.5%); } }
+
+.loadbar { animation: loadbar 3.6s ease-in-out forwards; }
+@keyframes loadbar { from { width: 0; } to { width: 100%; } }
+
+.studio { animation: studio 3.8s ease both; }
+@keyframes studio { 0%, 100% { opacity: 0; } 25%, 75% { opacity: 1; } }
+
+.trailer { animation: trailer 6.5s ease both; }
+@keyframes trailer { 0%, 100% { opacity: 0; transform: translateY(8px); } 20%, 82% { opacity: 1; transform: none; } }
+
+.banner { animation: banner 4.2s ease both; }
+@keyframes banner { 0% { opacity: 0; transform: scale(1.08); } 12%, 85% { opacity: 1; transform: none; } 100% { opacity: 0; } }
+
+.deadfade { animation: fade 2s ease both; }
+@keyframes fade { from { opacity: 0; } to { opacity: 1; } }
+
+.embers {
+  pointer-events: none;
+  background-image: radial-gradient(2px 2px at 20% 30%, #ffb45a 50%, transparent), radial-gradient(1.5px 1.5px at 70% 60%, #ff8a3a 50%, transparent),
+    radial-gradient(2px 2px at 45% 85%, #ffd08a 50%, transparent), radial-gradient(1px 1px at 85% 15%, #ffc070 50%, transparent);
+  background-size: 310px 370px;
+  animation: embers 14s linear infinite;
+  opacity: 0.6;
+}
+@keyframes embers { to { background-position: 310px -740px; } }
