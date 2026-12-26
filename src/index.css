@@ -1,8 +1,0 @@
-@import "tailwindcss";
-@import "@fontsource/cairo/arabic-500.css";
-@import "@fontsource/cairo/arabic-700.css";
-@import "@fontsource/cairo/arabic-900.css";
-@import "@fontsource/cairo/latin-700.css";
-@import "@fontsource/vt323/latin-400.css";
-
-html, body, #root { margin: 0; height: 100%; background: #140a08; }
